@@ -1,0 +1,26 @@
+/* resources/css/filament.css */
+
+/* Forzar visibilidad y tamaño en la celda del código de barras */
+.fi-ta-cell [data-svg] svg,
+.fi-ta-cell svg {
+    max-width: 100% !important;
+    height: auto !important;
+    display: block !important;
+    margin: 0 auto !important;
+}
+
+/* Asegurar que la celda tenga altura mínima y no oculte el contenido */
+.fi-ta-cell:has(svg) {
+    min-height: 100px !important;
+    padding: 8px !important;
+    overflow: visible !important;
+}
+
+/* Fondo blanco y borde para que destaque en tema oscuro */
+.fi-ta-cell:has(svg) > div {
+    background: white !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 6px !important;
+    padding: 8px !important;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1) !important;
+}
